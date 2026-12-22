@@ -4,19 +4,20 @@ Entry for the make.fun bounty `boost-x-daily-20261221-2000` by make.fun user **@
 
 ## What this is
 
-Four quote posts on X (@3a2oo) boosting @makefunai's newest posts, each carrying the play code, plus likes on the quoted posts. Posts stay public until results are posted.
+Four quote posts on X (@3a2oo) boosting four different @makefunai pool posts, each carrying the play code `makefun-cape-tundra-vine`, plus likes on the quoted posts. Posts stay public until results are posted. Run `main.ts` to print the four post URLs.
 
 ## Posts
 
 - https://x.com/3a2oo/status/2135360101271982581
 - https://x.com/3a2oo/status/2135360240761905235
 - https://x.com/3a2oo/status/2135360384483868987
-- https://x.com/3a2oo/status/2135360528199471174
+- https://x.com/3a2oo/status/2135370909313835383
 
 ## Files
 
 - `POSTS.json` — the four post URLs
 - `main.ts` — entrypoint that prints the post list
+- `.makefun/owner.json` — payout wallet ownership proof
 
 ## Owner
 
