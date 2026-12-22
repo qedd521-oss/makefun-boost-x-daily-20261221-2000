@@ -21,3 +21,9 @@ Four quote posts on X (@3a2oo) boosting @makefunai's newest posts, each carrying
 ## Owner
 
 GitHub: qedd521-oss · make.fun: @fang-xu · X: @3a2oo
+
+[![make.fun · boost-x-daily-20261221-2000](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261221-2000/qedd521-oss/makefun-boost-x-daily-20261221-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261221-2000/qedd521-oss/makefun-boost-x-daily-20261221-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000)
+
+Bounty: https://make.fun/bounty/boost-x-daily-20261221-2000
